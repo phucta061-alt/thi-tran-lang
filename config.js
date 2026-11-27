@@ -1,4 +1,4 @@
 // ĐỊA CHỈ SERVER CO-OP
 // Sau khi deploy Cloudflare xong, thay dòng dưới bằng địa chỉ của bạn, ví dụ:
 // window.TTL_SERVER = 'wss://ttl-relay.ten-cua-ban.workers.dev';
-window.TTL_SERVER = 'wss://ttl-relay-phucta.onrender.com';
+window.TTL_SERVER = 'wss://ttl-relay.phuctagamest.workers.dev';
